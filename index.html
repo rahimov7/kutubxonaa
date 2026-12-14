@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kutubxona</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#" class="logo">Kutubxona</a>
+      <nav class="nav">
+        <a href="#katalog">Katalog</a>
+        <a href="#haqida">Haqida</a>
+        <a href="#aloqa">Aloqa</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Kitoblarni onlayn qidiring va band qiling</h1>
+        <p>Kutubxona fondidagi minglab kitoblar bir joyda</p>
+        <div class="hero__actions">
+          <a href="#katalog" class="btn btn--primary">Katalogni ochish</a>
+          <a href="#haqida" class="btn btn--light">Ish vaqti</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="hours" id="haqida">
+      <div class="container grid">
+        <div class="card"><span>Dushanba–Shanba</span><strong>9:00–18:00</strong></div>
+        <div class="card"><span>Yakshanba</span><strong>Dam olish kuni</strong></div>
+        <div class="card"><span>Kitob muddati</span><strong>14 kun</strong></div>
+      </div>
+    </section>
+
+    <section class="filters">
+      <div class="container filters__inner">
+        <input type="search" id="search" placeholder="Kitob yoki muallif nomi bo‘yicha qidirish" aria-label="Qidirish">
+        <select id="genre" aria-label="Janr">
+          <option value="">Barcha janrlar</option>
+        <option value="Ertak">Ertak</option><option value="Bolalar adabiyoti">Bolalar adabiyoti</option><option value="Qissa">Qissa</option><option value="Tarix">Tarix</option><option value="She’riyat">She’riyat</option><option value="Ilmiy">Ilmiy</option></select>
+        <select id="status" aria-label="Holati">
+          <option value="">Barchasi</option>
+          <option value="free">Mavjud</option>
+          <option value="busy">Qo‘lda</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="catalog" id="katalog">
+      <div class="container">
+        <h2>Kitoblar katalogi</h2>
+        <div class="grid" id="books">
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #7a2e2e"></span>
+        <div>
+          <span class="book__genre">Ertak</span>
+          <h3>Zumrad va Qimmat</h3>
+          <span class="book__author">O‘zbek xalq ertagi</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status ">Mavjud</span>
+        <button class="btn btn--primary" data-id="0">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #1f4e5f"></span>
+        <div>
+          <span class="book__genre">Ertak</span>
+          <h3>Uch og‘a-ini botirlar</h3>
+          <span class="book__author">O‘zbek xalq ertagi</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status ">Mavjud</span>
+        <button class="btn btn--primary" data-id="1">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #b7791f"></span>
+        <div>
+          <span class="book__genre">Bolalar adabiyoti</span>
+          <h3>Sariq devni minib</h3>
+          <span class="book__author">Xudoyberdi To‘xtaboyev</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status ">Mavjud</span>
+        <button class="btn btn--primary" data-id="2">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #3f6b3a"></span>
+        <div>
+          <span class="book__genre">Qissa</span>
+          <h3>Shum bola</h3>
+          <span class="book__author">G‘afur G‘ulom</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status status--busy">Qo‘lda</span>
+        <button class="btn btn--primary" data-id="3" disabled="">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #5b3a70"></span>
+        <div>
+          <span class="book__genre">Ertak</span>
+          <h3>Susambil</h3>
+          <span class="book__author">O‘zbek xalq ertagi</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status ">Mavjud</span>
+        <button class="btn btn--primary" data-id="4">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #8a4b2a"></span>
+        <div>
+          <span class="book__genre">Tarix</span>
+          <h3>Boburnoma</h3>
+          <span class="book__author">Zahiriddin Muhammad Bobur</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status ">Mavjud</span>
+        <button class="btn btn--primary" data-id="5">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #2b4c80"></span>
+        <div>
+          <span class="book__genre">She’riyat</span>
+          <h3>Xamsa</h3>
+          <span class="book__author">Alisher Navoiy</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status ">Mavjud</span>
+        <button class="btn btn--primary" data-id="6">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #6b2d4f"></span>
+        <div>
+          <span class="book__genre">Tarix</span>
+          <h3>Qutadg‘u bilig</h3>
+          <span class="book__author">Yusuf Xos Hojib</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status status--busy">Qo‘lda</span>
+        <button class="btn btn--primary" data-id="7" disabled="">Band qilish</button>
+      </div>
+    </article>
+    <article class="card book">
+      <div class="book__top">
+        <span class="mini" style="--c: #2f5d50"></span>
+        <div>
+          <span class="book__genre">Ilmiy</span>
+          <h3>Algebra asoslari</h3>
+          <span class="book__author">Al-Xorazmiy</span>
+        </div>
+      </div>
+      <div class="book__bottom">
+        <span class="status ">Mavjud</span>
+        <button class="btn btn--primary" data-id="8">Band qilish</button>
+      </div>
+    </article></div>
+        <p id="empty" class="empty" hidden>Hech narsa topilmadi.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="aloqa">
+    <div class="container grid">
+      <div><h3>Kutubxona</h3><p>Kitob o‘qishni sevamiz</p></div>
+      <div><h3>Manzil</h3><p>Shahar, ko‘cha, uy raqami</p></div>
+      <div><h3>Aloqa</h3><p>+998 00 000 00 00</p></div>
+    </div>
+  </footer>
+
+  <dialog class="modal" id="modal">
+    <form id="form">
+      <h2>Kitobni band qilish</h2>
+      <p class="modal__book" id="modalBook"></p>
+      <input type="text" id="name" placeholder="Ismingizni kiriting" aria-label="Ism" required pattern=".*\S.*">
+      <p class="modal__note">Kitobni 3 kun ichida olib keting.</p>
+      <div class="modal__actions">
+        <button type="button" class="btn btn--gray" id="cancel">Bekor qilish</button>
+        <button type="submit" class="btn btn--primary">Tasdiqlash</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
